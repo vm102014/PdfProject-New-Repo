@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PDF Power Tools</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- pdf-lib: For creating and modifying PDF documents in the browser -->
+    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <!-- jszip: For creating zip files, used in the Split PDF tool for multiple outputs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <!-- Tesseract.js: For Optical Character Recognition (OCR) on images/PDFs -->
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+    <!-- mammoth.js: For converting .docx to HTML -->
+    <script src="https://cdn.jsdelivr.net/npm/mammoth@1.7.1/mammoth.browser.min.js"></script>
+    <!-- html2pdf.js: For converting HTML to PDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <!-- pdf.js: For parsing PDFs and extracting text -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.3.136/pdf.min.mjs" type="module"></script>
+    <!-- react-router-dom: For client-side routing -->
+    <script src="https://aistudiocdn.com/react-router-dom@^6.25.1" crossorigin="anonymous"></script>
+    <!-- Google Fonts for eSign -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat&family=Dancing+Script&family=Pacifico&display=swap" rel="stylesheet">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^6.25.1",
+    "@google/genai": "https://esm.run/@google/genai",
+    "mammoth": "https://aistudiocdn.com/mammoth@^1.11.0",
+    "tailwindcss": "https://aistudiocdn.com/tailwindcss@^4.1.13",
+    "jszip": "https://aistudiocdn.com/jszip@^3.10.1",
+    "pdfjs-dist": "https://aistudiocdn.com/pdfjs-dist@^5.4.149",
+    "pdf-lib": "https://aistudiocdn.com/pdf-lib@^1.17.1",
+    "next/": "https://aistudiocdn.com/next@^15.5.3/",
+    "next": "https://aistudiocdn.com/next@^15.5.3",
+    "tesseract.js": "https://aistudiocdn.com/tesseract.js@^6.0.1",
+    "html2pdf.js/": "https://aistudiocdn.com/html2pdf.js@^0.12.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

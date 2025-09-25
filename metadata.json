@@ -1,0 +1,5 @@
+{
+  "name": "PDF Power Tools",
+  "description": "A versatile web application for all your PDF needs. Easily convert JPEGs to PDF, merge multiple PDFs into one, split a single PDF into several, and compress PDFs to reduce file size. All tools are client-side, ensuring your files remain private.",
+  "requestFramePermissions": []
+}
